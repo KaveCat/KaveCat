@@ -1,6 +1,5 @@
-# 💫 About Me:
-A junior game dev... yeah :D<br>Also an artist...
-
+# About Me:
+I create stuff
 
 ## Socials:
 [![YouTube](https://img.shields.io/badge/YouTube-%23FF0000.svg?logo=YouTube&logoColor=white)](https://www.youtube.com/@KV13dev) 
